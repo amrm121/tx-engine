@@ -1,0 +1,11 @@
+[package]
+name = "tx-engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+csv = "1.4.0"
+rayon = "1.11.0"
+rust_decimal = "1.39.0"
+rust_decimal_macros = "1.39.0"
+serde = { version = "1.0.228", features = ["derive"] }
